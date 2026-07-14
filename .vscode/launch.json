@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "1. Generate Dataset",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/generate_dataset.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "2. Train & Evaluate Model",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/phishing_detector.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "3. Check an Email",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/check_email.py",
+            "console": "integratedTerminal"
+        }
+    ]
+}
